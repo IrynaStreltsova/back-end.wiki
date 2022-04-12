@@ -1,5 +1,3 @@
-Iryna Streltsova ІТКН-18-4
-
 Welcome to the back-end wiki!
 ## Emphasis
 
